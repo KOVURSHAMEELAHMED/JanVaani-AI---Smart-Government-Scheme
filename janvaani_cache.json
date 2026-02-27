@@ -1,0 +1,30 @@
+{
+    "ಗಿವ್ ಇನ್ಫಾರ್ಮಶನ್ ಅಬೌಟ್ ಸ್ಕಾಲರ್ಶಿಪ್ ಫಾರ್ ಸ್ಟೂಡೆಂಟ್ಸ್": {
+        "info": "{'error': 'Message: \\nStacktrace:\\nSymbols not available. Dumping unresolved backtrace:\\n\\t0x1187dd3\\n\\t0x1187e14\\n\\t0xf91db0\\n\\t0xfdc20a\\n\\t0xfdc4ab\\n\\t0x101de32\\n\\t0xffea84\\n\\t0x101b621\\n\\t0xffe7d6\\n\\t0xfd0049\\n\\t0xfd0e04\\n\\t0x13e6924\\n\\t0x13e1bf7\\n\\t0x13ff5a0\\n\\t0x11a0f58\\n\\t0x11a891d\\n\\t0x1190648\\n\\t0x1190812\\n\\t0x117a21a\\n\\t0x74875d49\\n\\t0x773fd81b\\n\\t0x773fd7a1\\n'}",
+        "last_updated": "2026-02-26T20:28:58.260684"
+    },
+    "ಡಿಗ್ರಿ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಯಾವ ಸ್ಕಾಲರ್ಶಿಪ್ ಗಳಿವೆ": {
+        "info": "{'error': 'HTTPConnectionPool(host=\\'localhost\\', port=63362): Max retries exceeded with url: /session/d3e48c378d301855f17743c12508bc23/url (Caused by NewConnectionError(\"HTTPConnection(host=\\'localhost\\', port=63362): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))'}",
+        "last_updated": "2026-02-26T20:30:34.665609"
+    },
+    "ಐ ಹ್ಯಾವ್ ಎ ಬಿಪಿಎಲ್ ಕಾರ್ಡ್ ಸ್ಕೀಮ್ಸ್ ಐ ಆಮ್ ಐ": {
+        "info": "{'error': 'Message: \\nStacktrace:\\nSymbols not available. Dumping unresolved backtrace:\\n\\t0x1187dd3\\n\\t0x1187e14\\n\\t0xf91db0\\n\\t0xfdc20a\\n\\t0xfdc4ab\\n\\t0x101de32\\n\\t0xffea84\\n\\t0x101b621\\n\\t0xffe7d6\\n\\t0xfd0049\\n\\t0xfd0e04\\n\\t0x13e6924\\n\\t0x13e1bf7\\n\\t0x13ff5a0\\n\\t0x11a0f58\\n\\t0x11a891d\\n\\t0x1190648\\n\\t0x1190812\\n\\t0x117a21a\\n\\t0x74875d49\\n\\t0x773fd81b\\n\\t0x773fd7a1\\n'}",
+        "last_updated": "2026-02-26T20:34:24.955344"
+    },
+    "ಹೌ ಟು ಐ ಗೆಟ್ ಅಂಡ್ ಐ ಮಾನ್ ಭಾರತ್ ಕಾರ್ಡ್": {
+        "info": "{'error': 'Message: \\nStacktrace:\\nSymbols not available. Dumping unresolved backtrace:\\n\\t0x1187dd3\\n\\t0x1187e14\\n\\t0xf91db0\\n\\t0xfdc20a\\n\\t0xfdc4ab\\n\\t0x101de32\\n\\t0xffea84\\n\\t0x101b621\\n\\t0xffe7d6\\n\\t0xfd0049\\n\\t0xfd0e04\\n\\t0x13e6924\\n\\t0x13e1bf7\\n\\t0x13ff5a0\\n\\t0x11a0f58\\n\\t0x11a891d\\n\\t0x1190648\\n\\t0x1190812\\n\\t0x117a21a\\n\\t0x74875d49\\n\\t0x773fd81b\\n\\t0x773fd7a1\\n'}",
+        "last_updated": "2026-02-26T20:39:12.682120"
+    },
+    "ಆಯುಷ್ಮಾನ್ ಭಾರತ್ ಕಾರ್ಡ್ ಮಡಿಸುವ ಟು": {
+        "info": "{'error': 'HTTPConnectionPool(host=\\'localhost\\', port=63149): Max retries exceeded with url: /session/88cea296013e991dbf735e43845a0719/url (Caused by NewConnectionError(\"HTTPConnection(host=\\'localhost\\', port=63149): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))'}",
+        "last_updated": "2026-02-26T20:39:57.821592"
+    },
+    "ಆಯುಷ್ಮಾನ್ ಭಾರತ್ ಕಾರ್ಡ್ ಮಂಡಿಸುವುದು": {
+        "info": "{'error': 'Message: \\nStacktrace:\\nSymbols not available. Dumping unresolved backtrace:\\n\\t0x5b7dd3\\n\\t0x5b7e14\\n\\t0x3c1db0\\n\\t0x40c20a\\n\\t0x40c4ab\\n\\t0x44de32\\n\\t0x42ea84\\n\\t0x44b621\\n\\t0x42e7d6\\n\\t0x400049\\n\\t0x400e04\\n\\t0x816924\\n\\t0x811bf7\\n\\t0x82f5a0\\n\\t0x5d0f58\\n\\t0x5d891d\\n\\t0x5c0648\\n\\t0x5c0812\\n\\t0x5aa21a\\n\\t0x74875d49\\n\\t0x773fd81b\\n\\t0x773fd7a1\\n'}",
+        "last_updated": "2026-02-26T20:45:00.742293"
+    },
+    "ಶ್ರೀ ಲ್ಯಾಪ್ಟಾಪ್ ಯೋಜನಾ ಗೆ ಯಾರಿಗೆ": {
+        "info": "{'error': 'HTTPConnectionPool(host=\\'localhost\\', port=58823): Max retries exceeded with url: /session/fa3577a3917138a202d551093d3ee845/url (Caused by NewConnectionError(\"HTTPConnection(host=\\'localhost\\', port=58823): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))'}",
+        "last_updated": "2026-02-26T20:46:06.514290"
+    }
+}
